@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html body {
+    height: 100%;
+    width: 100%;
+   
+    
+}
+
+
+header {
+   height:400px;
+   width: 100%;
+   background-image: url(./sheri.jpeg);
+   background-position: center;
+   background-size: cover;
+   position: relative;
+}
+header h1{
+    top: 0%;
+    left: 25%;
+    font-size: 70px;
+    text-align: center;
+    font-weight: 600;
+    position: absolute;
+ color: #17a2b8;
+}
+
+header h2{
+   bottom: 0;
+    left: 20%;
+    font-size: 70px;
+    text-align: center;
+    font-weight: 600;
+    position: absolute;
+ color: #17a2b8;
+}
+
+
+
+#main {
+   
+    height: 100%;
+    width: 100%;
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+#main .card {
+   background: white;
+    margin-top:5px;
+    text-align: center;
+    width: 290px;
+    height: 310px;
+    
+    border-radius: 15px;
+
+  
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.card img {
+
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.card h2 {
+    font-weight: 700;
+    font-size: 20px;
+
+
+}
+
+.card h3 {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.card h4 {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.card p {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.card .social-link {
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.social-link a {
+    text-decoration: none;
+    font-size: 20px;
+
+}
+
+.social-link a .ri-linkedin-fill {
+    color: #0078B6;
+}
+
+.social-link a .ri-github-fill {
+    color: #1F2328;
+}
+
+.social-link a .ri-instagram-line {
+    color: #FC1B65;
+}
+
+.social-link a .ri-twitter-x-fill {
+    color: #000000;
+}
